@@ -7,6 +7,9 @@ locals {
     test = {
       name = "Testing"
     }
+    staging = {
+      name = "Staging"
+    },
     prod = {
       name = "Production"
     }
